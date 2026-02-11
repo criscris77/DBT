@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: olympic_games
+    database: DBT_CRISTIAN
+    schema: DBT_CMORALESHAMMOUCHE
+    tables:
+      - name: COUNTRIES
+      - name: SUMMER
+      - name: WINTER
